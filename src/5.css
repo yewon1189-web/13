@@ -1,0 +1,69 @@
+html,
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: #a9d5ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+#mountain {
+    font-size: 380px;
+    position: absolute;
+    bottom: -55px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#person {
+    position: absolute;
+    left: 310px;
+    top: 530px;
+    font-size: 50px;
+    cursor: grab;
+}
+
+#flag {
+    position: absolute;
+    top: 230px;
+    left: 160px;
+    font-size: 80px;
+    opacity: 0;
+
+}
+
+#message {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 22px;
+    color: #006400;
+    font-weight: bold;
+    width: 150px;
+}
+
+#뒤로 {
+    background-color: rgb(255, 184, 42);
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 10px;
+
+}

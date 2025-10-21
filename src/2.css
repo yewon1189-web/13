@@ -1,0 +1,67 @@
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+}
+
+#뒤로 {
+    background-color: lightskyblue;
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    position: absolute;
+    top: 245px;
+    left: 150px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+#상자1,
+#상자2,
+#상자3,
+#상자4 {
+    width: 100px;
+    height: 100px;
+    z-index: 2;
+}
+
+#상자1 {
+    background-color: red;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+}
+
+#상자2 {
+    background-color: rgb(255, 119, 0);
+    position: absolute;
+    top: 180px;
+    left: 200px;
+
+}
+
+#상자3 {
+    background-color: rgb(246, 255, 0);
+    position: absolute;
+    top: 270px;
+    left: 120px;
+}
+
+#상자4 {
+    background-color: rgb(94, 255, 0);
+    position: absolute;
+    top: 290px;
+    left: 180px;
+}
+
+html,
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+}

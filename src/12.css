@@ -1,0 +1,80 @@
+#shackshack {
+    position: absolute;
+    left: 50%;
+    top: 60%;
+    transform: translate(-50%, -50%);
+    font-size: 100px;
+    cursor: grab;
+    z-index: 10;
+}
+
+html,
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+
+}
+
+
+
+
+#note1 {
+    left: 100px;
+    top: 200px;
+    animation-duration: 0.8s;
+    animation-delay: 0.1s;
+}
+
+#note2 {
+    left: 180px;
+    top: 250px;
+    animation-duration: 1.0s;
+    animation-delay: 0s;
+}
+
+#note3 {
+    left: 250px;
+    top: 180px;
+    animation-duration: 0.9s;
+    animation-delay: 0.2s;
+}
+
+
+.note {
+    position: absolute;
+    font-size: 50px;
+    transition: transform 0.2s ease;
+}
+
+.shaking {
+    animation: shake 0.3s infinite alternate;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+#뒤로 {
+    background-color: lightskyblue;
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 10px;
+}

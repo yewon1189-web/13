@@ -1,0 +1,60 @@
+#box2 {
+    position: relative;
+    width: 150px;
+    height: 100px;
+    background-color: #c96;
+    top: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+
+#box1 {
+    width: 150px;
+    height: 40px;
+    background-color: #964B00;
+    position: absolute;
+
+    top: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    cursor: grab;
+    color: white;
+    text-align: center;
+    line-height: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#cookie {
+    position: absolute;
+    top: 200px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    font-size: 50px;
+    display: none;
+    transition: transform 1s ease;
+}
+
+#뒤로 {
+    background-color: lightskyblue;
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 10px;
+
+}
+
+html,
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    background: #f0f8ff;
+    font-family: sans-serif;
+    background-color: rgb(16, 21, 67);
+}
+
+#serch {
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    font-size: 50px;
+    cursor: grab;
+    touch-action: none;
+    z-index: 2;
+}
+
+.star {
+    position: absolute;
+    font-size: 50px;
+    transition: transform 0.2s ease;
+    z-index: 1;
+}
+
+.star1 {
+    left: 50px;
+    top: 550px;
+}
+
+.star2 {
+    left: 250px;
+    top: 450px;
+}
+
+.star3 {
+    left: 250px;
+    top: 150px;
+}
+
+.star4 {
+    left: 300px;
+    top: 270px;
+}
+
+.star5 {
+    left: 100px;
+    top: 350px;
+}
+
+.star6 {
+    left: 120px;
+    top: 150px;
+}
+
+.star7 {
+    left: 200px;
+    top: 50px;
+}
+
+#back {
+    display: none;
+    position: absolute;
+    background: rgb(255, 251, 0);
+    width: 60px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    line-height: 30px;
+}
