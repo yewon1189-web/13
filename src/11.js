@@ -12,7 +12,7 @@ serch.ontouchmove = (e) => {
     if (!isTouching) return;
     const touch = e.touches[0];
 
-    // 돋보기 이동
+
     serch.style.left = touch.clientX - 30 + "px";
     serch.style.top = touch.clientY - 30 + "px";
 

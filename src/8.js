@@ -8,7 +8,7 @@ let isTouching = false;
 basket.ontouchstart = () => {
 
 
-    console.log("사과 등장!");
+    console.log("사과할마음!");
     apple.style.display = "block";
     apple.style.opacity = "0";
     apple.style.transform = "translate(-50%, 0)";

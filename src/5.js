@@ -26,7 +26,7 @@ person.ontouchmove = (e) => {
         message.textContent = "등산 성공! 🎉";
     }
 
-    console.log("움직이는 중...");
+    console.log("무야호~~");
 };
 
 person.ontouchend = (e) => {

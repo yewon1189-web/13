@@ -23,7 +23,7 @@ serch.ontouchmove = (e) => {
 
     if (touch.clientX > 150 && touch.clientX < 230 && touch.clientY > 200 && touch.clientY < 280) {
         star.textContent = "💎";
-        console.log("찾었다!");
+        console.log("심봤다~~~!");
     } else {
         star.textContent = "🌟";
     }

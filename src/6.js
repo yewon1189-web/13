@@ -16,7 +16,7 @@ needle.ontouchmove = (e) => {
     const touch = e.touches[0];
     needle.style.left = touch.clientX - 30 + "px";
     needle.style.top = touch.clientY - 40 + "px";
-    console.log("움직이는 중...");
+    console.log("졸려요너무좋ㅎ려");
 
     const needleRect = needle.getBoundingClientRect();
     const balloonRect = balloon.getBoundingClientRect();

@@ -27,7 +27,7 @@ slider.ontouchmove = (e) => {
     else if (ratio < 0.75) volumeIcon.textContent = "🔉";
     else volumeIcon.textContent = "🔊";
 
-    console.log("움직이는 중...", ratio);
+    console.log("랩 댄스 노래로 기선을제압해", ratio);
 };
 
 slider.ontouchend = () => {

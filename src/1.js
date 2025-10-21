@@ -18,7 +18,7 @@ cow.ontouchmove = (e) => {
     if (cowRect.top <= 100) {
         cow.style.display = "none";
         ufo.style.transform = "translate(-50%, -300px)";
-        console.log("납치");
+        console.log("소를내놔라이자식아");
         message.textContent = "우하하👽";
     }
 };

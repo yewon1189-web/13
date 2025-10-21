@@ -16,7 +16,7 @@ boxes.forEach((box) => {
         const touch = e.touches[0];
         box.style.left = touch.clientX - offsetX + "px";
         box.style.top = touch.clientY - offsetY + "px";
-        console.log("움직이는 중...");
+        console.log("배고프다");
     };
 
     box.ontouchend = (e) => {

@@ -31,11 +31,11 @@ racket.ontouchmove = (e) => {
         const ranY = Math.random() * height;
         fly.style.left = ranX + 'px';
         fly.style.top = ranY + 'px';
-        console.log("fly 도망!");
+        console.log("fly fly!");
     }
 };
 
 racket.ontouchend = () => {
     isDragging = false;
-    console.log("채 드래그 끝!");
+    console.log("무기 드래그 끝!");
 };

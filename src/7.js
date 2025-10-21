@@ -6,7 +6,7 @@ apples.forEach(apple => {
 
     apple.ontouchstart = (e) => {
         isTouching = true;
-        console.log("사과 터치 시작!");
+        console.log("사과 터치");
     };
 
     apple.ontouchmove = (e) => {
@@ -29,7 +29,7 @@ apples.forEach(apple => {
 
         if (overlap) {
             apple.style.display = "none";
-            console.log("사과 바구니");
+            console.log("사과 인더 바구니");
         }
     };
 
